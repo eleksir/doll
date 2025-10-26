@@ -1,0 +1,4 @@
+{
+	"loglevel": "info",
+	"logfile": "/var/log/messages"
+}
